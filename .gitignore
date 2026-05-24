@@ -1,0 +1,283 @@
+# ==============================
+# Python
+# ==============================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Python build/distribution
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+
+# ==============================
+# Virtual Environments
+# ==============================
+
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+
+# ==============================
+# Poetry
+# ==============================
+
+# Keep poetry.lock if this is an application project.
+# Ignore only Poetry local config.
+poetry.toml
+
+# Do NOT ignore these:
+# pyproject.toml
+# poetry.lock
+
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+secrets/
+credentials/
+config/secrets.*
+
+
+# ==============================
+# FastAPI / Uvicorn
+# ==============================
+
+*.log
+logs/
+uvicorn.log
+gunicorn.log
+
+# Runtime files
+*.pid
+*.sock
+
+
+# ==============================
+# Database
+# ==============================
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# PostgreSQL dumps/backups
+*.dump
+*.backup
+*.sql.gz
+*.psql
+
+
+# ==============================
+# Alembic
+# ==============================
+
+# Usually keep migrations in Git.
+# Ignore temporary migration cache only.
+alembic/__pycache__/
+migrations/__pycache__/
+
+# Do NOT ignore:
+# alembic.ini
+# migrations/versions/
+
+
+# ==============================
+# Testing
+# ==============================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+
+# ==============================
+# Type Checking / Linting / Formatting
+# ==============================
+
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+.ruff_cache/
+.pyre/
+.pytype/
+
+.cache/
+
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+
+.ipynb_checkpoints/
+
+
+# ==============================
+# VS Code
+# ==============================
+
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# If your VS Code settings contain personal paths/secrets,
+# ignore the whole .vscode folder instead.
+
+
+# ==============================
+# PyCharm / JetBrains
+# ==============================
+
+.idea/
+
+
+# ==============================
+# Windows
+# ==============================
+
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+*.lnk
+
+
+# ==============================
+# macOS
+# ==============================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+
+# ==============================
+# Linux
+# ==============================
+
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+
+# ==============================
+# Excel / Office Temporary Files
+# ==============================
+
+~$*
+*.tmp
+*.temp
+
+
+# ==============================
+# Data Files
+# ==============================
+
+# Uncomment these if your project uses large/private datasets.
+# data/
+# datasets/
+# *.csv
+# *.xlsx
+# *.xls
+# *.json
+# *.parquet
+*.txt
+
+
+# ==============================
+# API Testing Tools
+# ==============================
+
+# Restfox / Postman exports may contain tokens.
+# Uncomment if needed.
+# restfox/
+# postman/
+# *.postman_collection.json
+# *.postman_environment.json
+
+
+# ==============================
+# Docker
+# ==============================
+
+.docker/
+docker-compose.override.yml
+
+
+# ==============================
+# Local Project Scratch Files
+# ==============================
+
+scratch/
+tmp/
+temp/
+local/
+sandbox/
+notes/
+
+
+# ==============================
+# Personal Files
+# ==============================
+/trial/docs
